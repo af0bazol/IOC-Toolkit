@@ -1,0 +1,116 @@
+[
+  {
+    "type": "ipv4",
+    "normalized": "198.51.100.23",
+    "count": 2,
+    "lines": [7, 10]
+  },
+  {
+    "type": "ipv4",
+    "normalized": "203.0.113.42",
+    "count": 1,
+    "lines": [8]
+  },
+  {
+    "type": "ipv6",
+    "normalized": "2001:db8::5",
+    "count": 1,
+    "lines": [9]
+  },
+  {
+    "type": "domain",
+    "normalized": "login.alpha.invalid",
+    "count": 2,
+    "lines": [12, 13]
+  },
+  {
+    "type": "domain",
+    "normalized": "cdn.alpha.invalid",
+    "count": 1,
+    "lines": [14]
+  },
+  {
+    "type": "url",
+    "normalized": "https://login.alpha.invalid/auth",
+    "count": 2,
+    "lines": [18, 20]
+  },
+  {
+    "type": "url",
+    "normalized": "http://cdn.alpha.invalid/payload",
+    "count": 1,
+    "lines": [19]
+  },
+  {
+    "type": "url",
+    "normalized": "https://updates.alpha.invalid/v1.json",
+    "count": 1,
+    "lines": [21]
+  },
+  {
+    "type": "md5",
+    "normalized": "d41d8cd98f00b204e9800998ecf8427e",
+    "count": 2,
+    "lines": [23, 24]
+  },
+  {
+    "type": "sha1",
+    "normalized": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "count": 1,
+    "lines": [25]
+  },
+  {
+    "type": "sha256",
+    "normalized": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "count": 1,
+    "lines": [26]
+  },
+  {
+    "type": "sha256",
+    "normalized": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "count": 1,
+    "lines": [27]
+  },
+  {
+    "type": "ipv4",
+    "normalized": "192.0.2.44",
+    "count": 2,
+    "lines": [29, 30]
+  },
+  {
+    "type": "domain",
+    "normalized": "api.beta.invalid",
+    "count": 1,
+    "lines": [31]
+  },
+  {
+    "type": "domain",
+    "normalized": "files.beta.invalid",
+    "count": 1,
+    "lines": [32]
+  },
+  {
+    "type": "url",
+    "normalized": "https://api.beta.invalid:8443/check?id=1",
+    "count": 1,
+    "lines": [33]
+  },
+  {
+    "type": "url",
+    "normalized": "https://files.beta.invalid/dropper.bin",
+    "count": 1,
+    "lines": [34]
+  },
+  {
+    "type": "ipv6",
+    "normalized": "2001:db8:1::10",
+    "count": 2,
+    "lines": [36, 37]
+  },
+  {
+    "type": "domain",
+    "normalized": "xn--mnich-kva.example",
+    "count": 1,
+    "lines": [38]
+  }
+]

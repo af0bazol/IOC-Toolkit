@@ -1,0 +1,50 @@
+Incident Report: Synthetic Credential Theft
+Case ID: LAB-2026-0042
+Software version 10.2.3 was installed on the affected workstation.
+
+Executive Summary
+Analysts reviewed endpoint, proxy, and DNS records from an isolated lab.
+The first source was 198[.]51[.]100[.]23.
+A second sensor recorded 203.0.113.42,
+The IPv6 source was 2001[:]db8[:][:]5.
+Analysts later saw 198.51.100.23 again.
+
+DNS logs contained login[.]alpha[.]invalid.
+The same host login.alpha.invalid appeared in a cached event.
+A related host was cdn(.)alpha(.)invalid.
+The value 10.2.3 below is a software version, not an IPv4 address.
+The invalid candidate 999.999.999.999 must be rejected.
+
+Proxy logs recorded hxxps[:]//login[.]alpha[.]invalid/auth.
+Another request used hxxp://cdn[.]alpha[.]invalid/payload),
+The same URL hxxps://login(.)alpha(.)invalid/auth was repeated.
+An update path used hxxps[:]//updates[.]alpha[.]invalid/v1[.]json.
+
+Attachment MD5: d41d8cd98f00b204e9800998ecf8427e.
+The same MD5 appeared as D41D8CD98F00B204E9800998ECF8427E.
+Attachment SHA-1: da39a3ee5e6b4b0d3255bfef95601890afd80709.
+Attachment SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.
+Second SHA-256: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef.
+
+Host 192[.]0[.]2[.]44 contacted the test service.
+Later, 192.0.2.44 repeated the same behavior.
+Domain api[.]beta[.]invalid handled status traffic.
+Domain files[.]beta[.]invalid handled file traffic.
+API URL: hxxps[:]//api[.]beta[.]invalid[:]8443/check?id=1.
+File URL: hxxps[:]//files[.]beta[.]invalid/dropper[.]bin>
+
+IPv6 peer 2001:db8:1::10 appeared in a connection log.
+The same peer was written as 2001[:]db8[:]1[:][:]10.
+An IDN test used xn--mnich-kva[.]example.
+
+False Candidate Review
+Candidate 256.1.1.1 is not a valid IPv4 address.
+Token 1234567890abcdef is too short to be a supported hash.
+A single word localhost is outside the domain policy.
+A mail label without an address was recorded for the analyst.
+Closing punctuation after URLs must never become part of the IOC.
+
+Analyst Notes
+All values are synthetic and use documentation or reserved namespaces.
+The extractor must not perform HTTP or DNS requests.
+End of report.
