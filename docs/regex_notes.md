@@ -48,3 +48,44 @@ canonical representation, which makes this property true:
 
 ```text
 defang(defang(value)) == defang(value)
+```
+
+## URL punctuation
+
+Incident reports commonly wrap IOCs in prose. A URL candidate is stripped of a trailing period,
+comma, semicolon, exclamation mark, question mark, closing parenthesis, closing brace, angle bracket,
+or quotation mark. A final `]` is retained only when it is required by a bracketed IPv6 host.
+
+This policy intentionally prefers a clean IOC span over treating sentence punctuation as a URL path.
+
+## Error study on the synthetic sample
+
+The following table documents errors a regex-only implementation would make and the second layer
+that corrects them:
+
+| Candidate or situation | Regex-only risk | Post-validation result |
+| --- | --- | --- |
+| `999[.]999[.]999[.]999` | False-positive IPv4 shape | Rejected by `ipaddress` |
+| `256[.]1[.]1[.]1` | False-positive IPv4 shape | Rejected by `ipaddress` |
+| Software version `10[.]2[.]3` | False-positive domain shape | Rejected because all labels are numeric |
+| URL followed by `),` | Punctuation becomes part of the IOC | Explicit trimming fixes the span |
+| Domain inside a URL | Duplicate nested IOC | URL-first overlap handling suppresses it |
+| Unicode domain | ASCII-only regex can miss it | Unicode candidate plus IDNA validation supports it |
+
+Final measurement against `samples/expected.json`:
+
+| Stage | False positives | False negatives | Precision | Recall |
+| --- | ---: | ---: | ---: | ---: |
+| Final extraction plus validation | 0 | 0 | 100.0% | 100.0% |
+
+These numbers describe only the repository's 25-occurrence synthetic ground truth. They are not a
+claim of universal detection quality.
+
+## Known limitations
+
+- Syntax validity does not prove that infrastructure exists or is malicious.
+- Email addresses are not a supported IOC type; a domain inside an email can still be extracted.
+- Only HTTP and HTTPS URLs are emitted as URLs. A valid domain inside another scheme may still be
+  emitted as a domain.
+- Obfuscation beyond the documented tokens is out of scope.
+- Whole input is read into memory; very large feeds should use a streaming implementation.

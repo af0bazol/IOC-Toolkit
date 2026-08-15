@@ -179,6 +179,8 @@ Refanging changes text only. The program still does not open URLs or perform net
 
 ## Output fields
 
+By default, table, JSON, and CSV output contain only `raw` and `normalized`. Use `--details` to include type, provenance, count, context, and location metadata.
+
 | Field | Description |
 | --- | --- |
 | `raw` | Exact text matched in the first occurrence |
