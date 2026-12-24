@@ -1,0 +1,198 @@
+[
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/shai-hulud-chaindrop-npm-supply-chain",
+    "domains": [
+      "awqhnjewqjkl.icu",
+      "eth-mainnet.nodereal.io",
+      "eth.llamarpc.com",
+      "go.getblock.io",
+      "npm-cache.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/blog/esql-completion-curl-wget-detection-triage",
+    "domains": [
+      "acs-mirror.azureedge.net",
+      "api.github.com",
+      "apt.puppetlabs.com",
+      "archive.apache.org",
+      "artifacts.elastic.co",
+      "cdn.playwright.dev",
+      "cdn.teleport.dev",
+      "download.elastic.co",
+      "get.gravitational.com",
+      "login.microsoftonline.com",
+      "management.azure.com",
+      "mcr.microsoft.com",
+      "motd.ubuntu.com",
+      "packages.aks.azure.com",
+      "packages.microsoft.com",
+      "standards.ieee.org",
+      "storage.googleapis.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/contagious-interview-malware-svg-steganography",
+    "domains": [
+      "controller.rightwidth.dev",
+      "crypto.com",
+      "file.rightwidth.dev",
+      "ldb.rightwidth.dev",
+      "obfuscator.io",
+      "rightwidth.dev",
+      "upload.rightwidth.dev"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/telepuz-maas-malware-clickfix",
+    "domains": [
+      "cal.joycedoula.com.br",
+      "cal.snehamumbai.org",
+      "codebasecode.com",
+      "hurgadatour.shop",
+      "t.me",
+      "wblob.forum"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/mexican-banking-fraud-scmbanker-ref6045",
+    "domains": [
+      "api.ipify.org",
+      "bancaporinternetbbmx.online",
+      "fakeupdate.net",
+      "gestionmontelavaria2026.online",
+      "monteviral2026.duckdns.org",
+      "negratomasa2026.online",
+      "osogransd.online",
+      "ratonvaquero2026.online",
+      "ssinvestigaciones.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/oxloader-malware-loader-infostealer",
+    "domains": [
+      "app.miloyannopoulos.com",
+      "link.storjshare.io",
+      "node-js.prentiva99.info",
+      "rohitab.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/blockchain-c2-phantompulse-rat-sinkhole",
+    "domains": [
+      "0x666.info",
+      "api4.ipify.org",
+      "base.blockscout.com",
+      "checkip.amazonaws.com",
+      "cloudflare.com",
+      "eth.blockscout.com",
+      "fea22134.net",
+      "github.com",
+      "google.com",
+      "icanhazip.com",
+      "ipif.org",
+      "ipv4.icanhazip.com",
+      "microsoft.com",
+      "optimism.blockscout.com",
+      "panel.fefea22134.net",
+      "t.me",
+      "thoroughly-publisher-troy-clara.trycloudflare.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/tclbanker-brazilian-banking-trojan",
+    "domains": [
+      "afonsoferragista.com",
+      "arquivos-omie.com",
+      "campanha1-api.ef971a42.workers.dev",
+      "doccompartilhe.com",
+      "documentos-online.com",
+      "documents.ef971a42.workers.dev",
+      "mxtestacionamentos.com",
+      "pages.dev",
+      "recebamais.com",
+      "saogeraldoshiping.com",
+      "web.whatsapp.com",
+      "worker.dev"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/phantom-in-the-vault",
+    "domains": [
+      "0x666.info",
+      "base.blockscout.com",
+      "eth.blockscout.com",
+      "fefea22134.net",
+      "optimism.blockscout.com",
+      "panel.fefea22134.net",
+      "t.me",
+      "thoroughly-publisher-troy-clara.trycloudflare.com",
+      "trycloudflare.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/blog/axios-supply-chain-compromise-detections",
+    "domains": [
+      "packages.npm.org",
+      "sfrclak.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/axios-one-rat-to-rule-them-all",
+    "domains": [
+      "packages.npm.org",
+      "sfrclak.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/fake-installers-to-monero",
+    "domains": [
+      "autoupdatewinsystem.top",
+      "d3nxbjuv18k2dn.cloudfront.net",
+      "gulf.moneroocean.stream",
+      "icanhazip.com",
+      "ident.me",
+      "ipify.org",
+      "rapidfilesbaze.top",
+      "rapidfilesdatabaze.top",
+      "softappsbase.top",
+      "softwaredatabase.xyz",
+      "tabbysbakescodes.ws",
+      "tinyurl.com",
+      "tommysbakescodes.cv",
+      "tommysbakescodes.ws",
+      "urlscan.io",
+      "win64autoupdates.top",
+      "winautordr.hopto.org",
+      "winautordr.itemdb.com",
+      "winautordr.kozow.com",
+      "winautordr.ydns.eu",
+      "windirautoupdates.top",
+      "wndlogon.hopto.org",
+      "wndlogon.itemdb.com",
+      "wndlogon.kozow.com",
+      "wndlogon.ydns.eu"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/brushworm-targets-financial-services",
+    "domains": [
+      "resources.dawnnewsisl.com",
+      "www.google.com"
+    ]
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/illuminating-voidlink",
+    "domains": []
+  },
+  {
+    "url": "https://www.elastic.co/security-labs/threat-command/silentconnect-delivers-screenconnect",
+    "domains": [
+      "bumptobabeco.top",
+      "imansport.ir",
+      "instance-lh1907-relay.screenconnect.com",
+      "r2.dev",
+      "solpru.com"
+    ]
+  }
+]
